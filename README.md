@@ -18,7 +18,7 @@ The project involved querying a relational database using SQL and presenting ana
 - **PostgreSQL:** Relational database querying and analysis.
 - **SQL:** Data extraction, filtering, aggregation and analytical queries.
 - **Power BI:** Data visualisation.
-- - **PowerPoint:** presentation of analytical findings.
+- **PowerPoint:** presentation of analytical findings.
 
 ## Data Validation
 The database was examined across 15 tables.
